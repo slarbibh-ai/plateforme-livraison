@@ -1,6 +1,5 @@
-# plateforme-livraison
+
 Plateforme d'intermédiation pour la livraison de repas — code source privé.
-# Plateforme d'intermédiation — livraison de repas
 
 > Projet full-stack : applications mobiles, back-office, paiements et moteur de dispatch.
 > **Code source privé** — démonstration possible en entretien.
